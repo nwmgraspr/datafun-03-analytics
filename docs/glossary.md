@@ -93,8 +93,9 @@ A bare asterisk (`*,`) in the parameter list makes all following parameters keyw
 ```python
 def my_func(*, file_path: Path, column_name: str) -> list[float]: ...
 
-my_func(file_path=path, column_name="score")   # correct
-my_func(path, "score")                          # TypeError
+
+my_func(file_path=path, column_name="score")  # correct
+my_func(path, "score")  # TypeError
 ```
 
 WHY: Named arguments prevent argument-order mistakes

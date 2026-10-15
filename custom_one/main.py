@@ -13,7 +13,6 @@ uv run python -m custom_one.main.app_case
 
 """
 
-
 import pandas as pd
 
 # Data for 10 cities
@@ -28,7 +27,7 @@ data = {
         "San Antonio",
         "San Diego",
         "Dallas",
-        "San Jose"
+        "San Jose",
     ],
     "Population": [
         8336817,
@@ -40,8 +39,8 @@ data = {
         1434625,
         1386932,
         1304379,
-        1013240
-    ]
+        1013240,
+    ],
 }
 
 # Create DataFrame
